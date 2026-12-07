@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tjatmbtm-rgb.github.io/trending-toys/sitemap.xml
+Sitemap: https://trending-toys.pages.dev/sitemap.xml
